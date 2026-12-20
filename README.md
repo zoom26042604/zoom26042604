@@ -1,4 +1,4 @@
-<img width="100%" alt="Nathan FERRE" src="https://cdn.jsdelivr.net/gh/zoom26042604/zoom26042604@5d646738180b6ad93591f332e3fd065e7010845f/banners/header.svg"/>
+<img width="100%" alt="zoom26042604" src="https://cdn.jsdelivr.net/gh/zoom26042604/zoom26042604@5d646738180b6ad93591f332e3fd065e7010845f/banners/header.svg"/>
 
 <img width="100%" alt="About Me" src="https://cdn.jsdelivr.net/gh/zoom26042604/zoom26042604@5d646738180b6ad93591f332e3fd065e7010845f/banners/about-me.svg"/>
 
